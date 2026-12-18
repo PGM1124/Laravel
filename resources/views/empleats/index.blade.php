@@ -9,6 +9,7 @@
             <th>Nom</th>
             <th>Correu</th>
             <th>Departament</th>
+            <th>Oficines</th>
             <th class="text-end">Sou</th>
         </tr>
         </thead>
@@ -18,6 +19,7 @@
                 <td>{{ $empleat->nom }}</td>
                 <td>{{ $empleat->email }}</td>
                 <td>{{ $empleat->departament->value }}</td>
+                <td>{{ $empleat->oficina?->nom ?? '—' }}</td>
                 <td class="text-end">{{ number_format($empleat->sou, 2, ',', '.') }} €</td>
             </tr>
         @empty

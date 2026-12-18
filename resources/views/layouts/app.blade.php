@@ -25,8 +25,14 @@
                 @if (Route::has('productes.index'))
                     <li class="nav-item"><a class="nav-link" href="{{ route('productes.index') }}">Productes</a></li>
                 @endif
+                @if (Route::has('categories.index'))
+                    <li class="nav-item"><a class="nav-link" href="{{ route('categories.index') }}">Categories</a></li>
+                @endif
                 @if (Route::has('empleats.index'))
                     <li class="nav-item"><a class="nav-link" href="{{ route('empleats.index') }}">Empleats</a></li>
+                @endif
+                @if (Route::has('oficines.index'))
+                    <li class="nav-item"><a class="nav-link" href="{{ route('oficines.index') }}">Oficines</a></li>
                 @endif
             </ul>
 
