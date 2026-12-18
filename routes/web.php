@@ -27,3 +27,9 @@ Route::get('/hola', function () {
 Auth::routes();
 
 Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::middleware('auth')->group(function () {
+    Route::get('/productes', [ProducteController::class, 'index'])->name('productes.index');
+    Route::get('/categories', [CategoriaController::class, 'index'])->name('categories.index');
+    Route::get('/empleats', [EmpleatController::class, 'index'])->name('empleats.index');
+    Route::get('/oficines', [OficinesController::class, 'index'])->name('oficines.index');
+});
